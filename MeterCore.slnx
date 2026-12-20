@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="API/MeterCore.API/MeterCore.API.csproj" />
+  <Project Path="Application/MeterCore.Application/MeterCore.Application.csproj" />
+  <Project Path="Infrastructure/MeterCore.Infrastructure/MeterCore.Infrastructure.csproj" />
+  <Project Path="MeterCore.Domain/MeterCore.Domain/MeterCore.Domain.csproj" />
+</Solution>
